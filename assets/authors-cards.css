@@ -1,0 +1,52 @@
+.authors-cards.ios-light{
+  display:grid; gap:32px; margin:24px 0;
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Arial,sans-serif;
+}
+
+.authors-cards__card{
+  background:#fff;
+  border:1px solid #e5e7eb;
+  border-radius:20px;
+  padding:20px;
+  box-shadow:0 4px 12px rgba(0,0,0,.05);
+  transition:transform .2s ease, box-shadow .2s ease;
+}
+.authors-cards__card:hover{
+  transform:translateY(-2px);
+  box-shadow:0 6px 18px rgba(0,0,0,.08);
+}
+
+.authors-cards__header{
+  display:grid;
+  grid-template-columns:1fr 96px; /* isim, avatar */
+  align-items:center;
+  gap:16px;
+  margin-bottom:12px;
+}
+
+.authors-cards__name{
+  font-weight:700;
+  font-size:20px;
+  color:#111827;
+}
+.authors-cards__name a{ color:inherit; text-decoration:none }
+.authors-cards__name a:hover{ text-decoration:underline }
+
+.authors-cards__avatar-wrap{ width:96px;height:96px;border-radius:50%;overflow:hidden;justify-self:end }
+.authors-cards__avatar{ width:96px;height:96px;border-radius:50% }
+
+.authors-cards__list{ list-style:none; margin:0; padding:0 }
+.authors-cards__item{ padding:12px 0; border-top:1px solid #f3f4f6 }
+.authors-cards__item:first-child{ border-top:0 }
+.authors-cards__post{
+  font-weight:600; font-size:18px; color:#111827; text-decoration:none;
+}
+.authors-cards__post:hover{ text-decoration:underline }
+.authors-cards__date{ color:#6b7280; font-size:14px; margin-top:4px }
+
+@media(max-width:700px){
+  .authors-cards__header{ grid-template-columns:1fr 72px }
+  .authors-cards__avatar-wrap,.authors-cards__avatar{ width:72px;height:72px }
+  .authors-cards__name{ font-size:18px }
+  .authors-cards__post{ font-size:16px }
+}
